@@ -1,6 +1,6 @@
 {
     "name" : "drop-by-drop",
-    "compatibility_data" : "2026-12-06",
+    "compatibility_date" : "2026-12-06",
     "assets" : {
         "directory" : "./dist"
     }
