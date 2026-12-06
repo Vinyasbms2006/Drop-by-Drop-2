@@ -90,6 +90,13 @@ const projects = [
     description: 'A site photograph from Purva Atria Apartment in Dollars Colony shows a concrete ring-lined well opened for inspection in the garden area, with its circular covers alongside.',
     facts: [['Apartment site', 'Ring-lined well with circular covers']],
     work: ['Concrete ring-lined well in the garden area.', 'Circular covers for the ring structure.'], source: 'Drop By Drop project photograph.'
+  },
+  {
+    id: 'north-west-county-villa', title: 'North West County Villa', location: 'Rajanakunte, Bengaluru', category: 'residential', tag: 'VILLA COMMUNITY', image: 'project-north-west-county-villa.webp', coverPosition: 'center 55%',
+    summary: 'Recharge pit and pipework construction at a villa community.', highlight: 'Recharge pit under construction', status: 'Site work photographed',
+    description: 'A site photograph from North West County Villa in Rajanakunte shows a worker cutting a pipe inside an excavated pit, with large pipelines running alongside, during construction of the rainwater system.',
+    facts: [['Villa community', 'Excavated pit with pipework']],
+    work: ['Excavated pit prepared for rainwater recharge.', 'Pipes cut and fitted on site.'], source: 'Drop By Drop project photograph.'
   }
 ];
 
